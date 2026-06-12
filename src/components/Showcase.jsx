@@ -1,46 +1,10 @@
-// Import product images from the assets folder so Vite can optimize them.
-import deviceSingleImage from "../assets/reaxis-device-single.jpg";
-import deviceMainImage from "../assets/reaxis-device-main.png";
+// Import the exploded product view from the assets folder so Vite can optimize it.
 import explodedImage from "../assets/reaxis-exploded.png";
 
-const hardwareFeatures = [
-  "Dual-point posture sensing",
-  "Real-time haptic feedback",
-  "Lightweight ergonomic form",
-];
-
-// This component presents the Reaxis hardware and internal engineering story.
+// This component presents the Reaxis engineering story.
 function Showcase() {
   return (
-    <section className="section showcase-section">
-      <div className="section-header">
-        <p className="eyebrow">Hardware</p>
-        <h2>Built for all-day posture awareness</h2>
-        <p>
-          A discreet wearable designed to help users understand posture patterns
-          without interrupting their day.
-        </p>
-      </div>
-
-      <div className="hardware-showcase">
-        <article className="product-panel product-panel-large">
-          <img src={deviceSingleImage} alt="Single Reaxis wearable product" />
-        </article>
-
-        <article className="product-panel">
-          <img src={deviceMainImage} alt="Complete Reaxis product render" />
-        </article>
-      </div>
-
-      <div className="feature-card-grid">
-        {hardwareFeatures.map((feature) => (
-          <article className="feature-card" key={feature}>
-            <div className="feature-dot" />
-            <h3>{feature}</h3>
-          </article>
-        ))}
-      </div>
-
+    <section className="section showcase-section" id="hardware">
       <div className="technology-panel">
         <div className="technology-copy">
           <p className="eyebrow">Engineering</p>

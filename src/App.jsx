@@ -2,22 +2,28 @@
 import "./App.css";
 
 // Import each reusable page section from the components folder.
+import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import Problem from "./components/Problem";
-import Solution from "./components/Solution";
+import WearingExperience from "./components/WearingExperience";
 import Showcase from "./components/Showcase";
 import AppExperience from "./components/AppExperience";
+import Waitlist from "./components/Waitlist";
+import Footer from "./components/Footer";
 
 // App is the main component that puts the page sections together.
 function App() {
   return (
-    <main className="app">
-      <Hero />
-      <Problem />
-      <Solution />
-      <Showcase />
-      <AppExperience />
-    </main>
+    <>
+      <Navbar />
+      <main className="app">
+        <Hero />
+        <WearingExperience />
+        <Showcase />
+        <AppExperience />
+        <Waitlist />
+      </main>
+      <Footer />
+    </>
   );
 }
 
