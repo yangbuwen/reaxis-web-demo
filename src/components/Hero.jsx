@@ -4,7 +4,7 @@ import heroProductImage from "../assets/reaxis-device-main.png";
 // This component contains the full hero section at the top of the page.
 function Hero() {
   return (
-    <section className="hero-section" id="top">
+    <section className="hero-section" id="hero">
       <div className="hero-content">
         <div className="hero-copy">
           <p className="eyebrow">Reaxis AI Posture Health Wearable</p>

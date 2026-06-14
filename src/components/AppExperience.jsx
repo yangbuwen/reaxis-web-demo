@@ -1,25 +1,28 @@
-// Import app screen images from the assets folder.
 import appHomeImage from "../assets/app-home.png";
 import appDataImage from "../assets/app-data.png";
-import appConsultationImage from "../assets/app-consultation.png";
 import appExerciseImage from "../assets/app-exercise.png";
+import appConsultationImage from "../assets/app-consultation.png";
 
 const appScreens = [
   {
-    label: "Home",
+    label: "Dashboard",
+    description: "Daily posture status, coach prompts, and session summaries in one calm overview.",
     image: appHomeImage,
   },
   {
-    label: "Data Recording",
+    label: "Progress Tracking",
+    description: "Trend data helps users understand posture patterns across work and study sessions.",
     image: appDataImage,
   },
   {
-    label: "Consultation",
-    image: appConsultationImage,
+    label: "Exercise Guidance",
+    description: "Personalized routines turn posture feedback into clear recovery actions.",
+    image: appExerciseImage,
   },
   {
-    label: "Exercise Plan",
-    image: appExerciseImage,
+    label: "Expert Consultation",
+    description: "Professional support connects users with guidance when deeper help is needed.",
+    image: appConsultationImage,
   },
 ];
 
@@ -33,13 +36,13 @@ const productLoop = [
 // This component shows how the mobile app completes the Reaxis product loop.
 function AppExperience() {
   return (
-    <section className="section app-experience-section">
+    <section className="section app-experience-section" id="app">
       <div className="section-header">
-        <p className="eyebrow">App Experience</p>
-        <h2>Coaching that turns signals into habits</h2>
+        <p className="eyebrow">AI Coaching Platform</p>
+        <h2>From posture signals to guided health habits.</h2>
         <p>
-          Reaxis connects wearable sensing with guided insights, exercise plans,
-          and expert support.
+          The companion platform turns wearable data into coaching, progress
+          visibility, exercise guidance, and expert support.
         </p>
       </div>
 
@@ -55,8 +58,13 @@ function AppExperience() {
       <div className="app-screen-grid">
         {appScreens.map((screen) => (
           <article className="app-screen-card" key={screen.label}>
-            <img src={screen.image} alt={`${screen.label} app screen`} />
-            <h3>{screen.label}</h3>
+            <div className="app-screen-visual">
+              <img src={screen.image} alt={`${screen.label} app screen`} />
+            </div>
+            <div className="app-screen-copy">
+              <h3>{screen.label}</h3>
+              <p>{screen.description}</p>
+            </div>
           </article>
         ))}
       </div>

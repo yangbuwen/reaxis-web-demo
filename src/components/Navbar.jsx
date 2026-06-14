@@ -2,16 +2,16 @@
 function Navbar() {
   return (
     <header className="navbar">
-      <a className="navbar-logo" href="#top" aria-label="Reaxis home">
+      <a className="navbar-logo" href="#hero" aria-label="Reaxis home">
         <span className="logo-mark" />
         Reaxis
       </a>
 
       <nav className="navbar-links" aria-label="Primary navigation">
-        <a href="#features">Features</a>
+        <a href="#wearing">Features</a>
         <a href="#hardware">Hardware</a>
         <a href="#app">App</a>
-        <a href="#about">About</a>
+        <a href="#waitlist">About</a>
       </nav>
 
       <a className="navbar-cta" href="#waitlist">
