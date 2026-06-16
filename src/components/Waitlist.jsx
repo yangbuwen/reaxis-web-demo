@@ -3,19 +3,23 @@ function Waitlist() {
   return (
     <section className="waitlist-section" id="waitlist">
       <div className="waitlist-content">
-        <p className="eyebrow">Early Access</p>
-        <h2>Join the Reaxis Waitlist</h2>
-        <p>
-          Improve posture with AI-powered wearable coaching designed for daily
-          screen time, healthier habits, and long-term body awareness.
-        </p>
+        <div className="waitlist-header">
+          <p className="eyebrow">Early Access</p>
+          <h2>Join the Reaxis Waitlist</h2>
+          <p>
+            Improve posture with AI-powered wearable coaching designed for daily
+            screen time, healthier habits, and long-term body awareness.
+          </p>
+        </div>
 
-        <form className="waitlist-form">
-          <input type="email" placeholder="Enter your email" aria-label="Email" />
-          <button type="button">Join Waitlist</button>
-        </form>
+        <div className="waitlist-action">
+          <form className="waitlist-form">
+            <input type="email" placeholder="Enter your email" aria-label="Email" />
+            <button type="button">Join Waitlist</button>
+          </form>
 
-        <span className="trust-text">No spam. Early access updates only.</span>
+          <span className="trust-text">No spam. Early access updates only.</span>
+        </div>
       </div>
     </section>
   );
