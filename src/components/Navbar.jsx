@@ -1,5 +1,25 @@
 // Navbar gives visitors quick access to the major product sections.
 function Navbar() {
+  const scrollToSection = (event, id) => {
+    const section = document.getElementById(id);
+
+    if (!section) {
+      return;
+    }
+
+    event.preventDefault();
+
+    const navOffset = 0;
+    const y = section.getBoundingClientRect().top + window.scrollY - navOffset;
+
+    window.scrollTo({
+      top: y,
+      behavior: "smooth",
+    });
+
+    window.history.pushState(null, "", `#${id}`);
+  };
+
   return (
     <header className="navbar">
       <a className="navbar-logo" href="#hero" aria-label="Reaxis home">
@@ -8,14 +28,29 @@ function Navbar() {
       </a>
 
       <nav className="navbar-links" aria-label="Primary navigation">
-        <a href="#wearing">Features</a>
-        <a href="#hardware">Hardware</a>
-        <a href="#app">App</a>
-        <a href="#waitlist">About</a>
+        <a href="#hardware" onClick={(event) => scrollToSection(event, "hardware")}>
+          Hardware
+        </a>
+        <a href="#app" onClick={(event) => scrollToSection(event, "app")}>
+          App
+        </a>
+        <a href="#founder" onClick={(event) => scrollToSection(event, "founder")}>
+          Vision
+        </a>
+        <a href="#research" onClick={(event) => scrollToSection(event, "research")}>
+          Research
+        </a>
+        <a href="#building" onClick={(event) => scrollToSection(event, "building")}>
+          Timeline
+        </a>
       </nav>
 
-      <a className="navbar-cta" href="#waitlist">
-        Join Waitlist
+      <a
+        className="navbar-cta"
+        href="#community"
+        onClick={(event) => scrollToSection(event, "community")}
+      >
+        Early Access
       </a>
     </header>
   );

@@ -1,27 +1,22 @@
-import appHomeImage from "../assets/app-home.png";
-import appDataImage from "../assets/app-data.png";
-import appExerciseImage from "../assets/app-exercise.png";
-import appConsultationImage from "../assets/app-consultation.png";
+import appHomeImage from "../assets/app-home-optimized.png";
+import appDataImage from "../assets/app-data-optimized.png";
+import appExerciseImage from "../assets/app-exercise-optimized.png";
+import appConsultationImage from "../assets/app-consultation-optimized.png";
 
-const appScreens = [
-  {
-    label: "Dashboard",
-    description: "Daily posture status, coach prompts, and session summaries in one calm overview.",
-    image: appHomeImage,
-  },
+const featureBlocks = [
   {
     label: "Progress Tracking",
-    description: "Trend data helps users understand posture patterns across work and study sessions.",
+    description: "Trend data shows how posture patterns change over time.",
     image: appDataImage,
   },
   {
     label: "Exercise Guidance",
-    description: "Personalized routines turn posture feedback into clear recovery actions.",
+    description: "Short routines turn feedback into clear recovery actions.",
     image: appExerciseImage,
   },
   {
     label: "Expert Consultation",
-    description: "Professional support connects users with guidance when deeper help is needed.",
+    description: "Professional support is available when deeper guidance is needed.",
     image: appConsultationImage,
   },
 ];
@@ -38,11 +33,11 @@ function AppExperience() {
   return (
     <section className="section app-experience-section" id="app">
       <div className="section-header">
-        <p className="eyebrow">AI Coaching Platform</p>
-        <h2>From posture signals to guided health habits.</h2>
+        <p className="eyebrow">App Experience</p>
+        <h2>Signals become simple next steps.</h2>
         <p>
-          The companion platform turns wearable data into coaching, progress
-          visibility, exercise guidance, and expert support.
+          The companion app turns posture signals into actions users can
+          understand, track, and follow.
         </p>
       </div>
 
@@ -55,18 +50,44 @@ function AppExperience() {
         ))}
       </div>
 
-      <div className="app-screen-grid">
-        {appScreens.map((screen) => (
-          <article className="app-screen-card" key={screen.label}>
-            <div className="app-screen-visual">
-              <img src={screen.image} alt={`${screen.label} app screen`} />
-            </div>
-            <div className="app-screen-copy">
-              <h3>{screen.label}</h3>
-              <p>{screen.description}</p>
-            </div>
-          </article>
-        ))}
+      <div className="app-product-layout">
+        <article className="app-primary-screen">
+          <div className="app-primary-visual">
+            <img
+              src={appHomeImage}
+              alt="Home Dashboard app screen"
+              width="520"
+              height="1056"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div className="app-primary-copy">
+            <h3>Home Dashboard</h3>
+            <p>Daily posture status and coaching prompts in one calm overview.</p>
+          </div>
+        </article>
+
+        <div className="app-feature-list">
+          {featureBlocks.map((feature) => (
+            <article className="app-feature-block" key={feature.label}>
+              <div className="app-feature-preview">
+                <img
+                  src={feature.image}
+                  alt={`${feature.label} app preview`}
+                  width="520"
+                  height="1056"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div>
+                <h3>{feature.label}</h3>
+                <p>{feature.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   );

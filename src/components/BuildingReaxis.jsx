@@ -1,24 +1,20 @@
 const buildStages = [
   {
-    stage: "2023",
-    title: "Noticed a Pattern",
-    text: "Years of screen-heavy work revealed a recurring problem: people often respond to posture issues only after discomfort appears.",
+    stage: "Stage 01",
+    meta: "Personal Observation",
+    title: "Problem Discovery",
+    text: "A personal posture problem became the starting point.",
   },
   {
-    stage: "2024",
-    title: "Built the First Prototype",
-    text: "Experimented with wearable sensors and posture tracking systems. Early testing showed that alerts alone did not create lasting behavioral change.",
+    stage: "Stage 02",
+    title: "Prototype Exploration",
+    text: "Early models tested how sensing and gentle feedback could live on the body.",
   },
   {
-    stage: "2025",
-    title: "Learned What Was Missing",
-    text: "Research and experimentation revealed that users needed context, progress tracking, and guidance, not just reminders.",
-  },
-  {
-    stage: "2026",
-    title: "Building Reaxis",
+    stage: "Stage 03",
+    title: "Product Experience",
     status: "Now",
-    text: "Combining wearable sensing, AI-powered insights, and recovery-focused experiences into a single posture health platform.",
+    text: "The wearable and app now work together as one posture health experience.",
   },
 ];
 
@@ -27,8 +23,8 @@ function BuildingReaxis() {
     <section className="building-section" id="building">
       <div className="building-content">
         <div className="building-heading">
-          <p className="eyebrow">Product Development</p>
-          <h2>Building Reaxis</h2>
+          <p className="eyebrow">Product Timeline</p>
+          <h2>Problem to product.</h2>
         </div>
 
         <div className="building-timeline" aria-label="Reaxis product development timeline">
@@ -40,6 +36,7 @@ function BuildingReaxis() {
               <div className="building-marker" aria-hidden="true" />
               <div className="building-stage-copy">
                 <span>{item.stage}</span>
+                {item.meta && <small>{item.meta}</small>}
                 <h3>
                   {item.title}
                   {item.status && <em> — {item.status}</em>}

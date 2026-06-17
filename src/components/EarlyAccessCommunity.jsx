@@ -1,20 +1,22 @@
 const communityCards = [
   {
-    title: "Early Product Access",
-    body: "Preview new features, app experiences, and hardware concepts before public release.",
+    title: "Preview Product Updates",
+    body: "Preview hardware and app updates before launch.",
   },
   {
-    title: "Prototype Testing",
-    body: "Participate in future testing programs and help validate real-world posture experiences.",
+    title: "Join Prototype Feedback Rounds",
+    body: "Help validate real-world posture experiences.",
   },
   {
-    title: "Direct Feedback Channel",
-    body: "Share ideas and feedback directly with the founder as Reaxis evolves.",
+    title: "Influence Launch Priorities",
+    body: "Share what feels useful, clear, or missing.",
   },
-  {
-    title: "Founding Member Recognition",
-    body: "Become part of the first community helping shape the future of posture health.",
-  },
+];
+
+const currentStage = [
+  "Hardware Prototype",
+  "Companion App",
+  "Community Testing",
 ];
 
 function EarlyAccessCommunity() {
@@ -22,12 +24,11 @@ function EarlyAccessCommunity() {
     <section className="community-section" id="community">
       <div className="community-content">
         <div className="community-heading">
-          <p className="eyebrow">Founding Member Program</p>
-          <h2>Help Shape the Future of Posture Health</h2>
+          <p className="eyebrow">Early Access Community</p>
+          <h2>Help shape Reaxis before launch.</h2>
           <p>
-            Founding members receive early access to product updates, prototype
-            testing opportunities, and the chance to influence future product
-            decisions.
+            Join the first community testing a calmer way to build posture
+            awareness.
           </p>
         </div>
 
@@ -39,6 +40,25 @@ function EarlyAccessCommunity() {
             </article>
           ))}
         </div>
+
+        <div className="community-status" aria-label="Current Reaxis stage">
+          <span>Current Stage</span>
+          <div className="community-status-items">
+            {currentStage.map((stage, index) => (
+              <p
+                className={index === currentStage.length - 1 ? "is-next" : ""}
+                key={stage}
+              >
+                {index === currentStage.length - 1 ? "→" : "✓"} {stage}
+              </p>
+            ))}
+          </div>
+        </div>
+
+        <form className="community-form">
+          <input type="email" placeholder="Enter your email" aria-label="Email" />
+          <button type="button">Join Early Access</button>
+        </form>
       </div>
     </section>
   );
